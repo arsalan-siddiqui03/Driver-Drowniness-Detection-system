@@ -1,0 +1,6 @@
+
+
+python -m venv venv
+.\venv\Scripts\activate
+pip install opencv-python mediapipe==0.10.14 protobuf==4.25.3 numpy pygame
+python main.py
